@@ -1,0 +1,55 @@
+Project Name: MP3 Tag Reader and Editor
+
+
+Name: CHANDAN H N
+ID: 25021_418
+Date: 23-11-2025
+
+
+Introduction
+
+The MP3 Tag Reader and Editor is a C-language project used to read and modify metadata (tags) inside MP3 audio files.
+These tags contain important information such as Title, Artist, Album, Year, Comment, and Genre.
+
+The project follows the ID3v2 standard, reads frames from the MP3 file, displays the tag information, and allows the user to edit selected tags.
+A new MP3 file is created for every edit so the original file remains safe.
+
+
+Tools Used
+
+Language: C
+
+Compiler: GCC
+
+File Standards: ID3v2.3 / ID3v2.4
+
+Editor/IDE: VS Code / Linux Shell
+
+
+Example Output
+Viewing Tag
+===== MP3 TAG INFORMATION =====
+Title   : Hello_BRO
+Artist  : Yo Yo Honey Singh
+Album   : Yaariyan
+Year    : 2013
+Comment : Nice Song
+Genre   : Pop
+================================
+
+
+Conclusion
+
+This MP3 Tag Reader and Editor project helps understand:
+
+File handling in binary mode
+
+Big-endian and synchsafe number decoding
+
+Working with file formats
+
+Parsing structured file data
+
+Editing specific sections without corrupting audio
+
+The project is simple, efficient, and demonstrates strong knowledge of C programming, file manipulation, and the MP3 ID3 tagging system.
